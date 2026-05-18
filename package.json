@@ -4,8 +4,8 @@
   "private": true,
   "scripts": {
     "build": "npm run build:client && npm run build:server",
-    "build:client": "cd client && npm ci && npm run build",
-    "build:server": "cd server && npm ci && npm run build",
+    "build:client": "cd client && npm ci --include=dev && npm run build",
+    "build:server": "cd server && npm ci --include=dev && npm run build",
     "start": "cd server && npm start",
     "dev": "concurrently \"cd server && npm run dev\" \"cd client && npm run dev\""
   },
