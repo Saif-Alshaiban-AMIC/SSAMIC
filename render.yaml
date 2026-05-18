@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: ssamic-mern
+    env: node
+    region: oregon
+    plan: free
+    buildCommand: npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGODB_URI
+        sync: false   # set manually in Render dashboard
+      - key: POWER_AUTOMATE_URL
+        sync: false   # optional
